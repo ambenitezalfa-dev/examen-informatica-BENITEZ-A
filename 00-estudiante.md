@@ -1,8 +1,8 @@
 # Datos del estudiante
 
-- **Apellido y nombre:**
-- GALVAN, HUGO
-- **Tecnicatura:** (Higiene y Seguridad / Comercio Exterior / Marketing Digital / Seguros / Administración de Empresas)
-- **Cohorte / turno:**
-- **Fecha:**
+- **Apellido y nombre:** 
+- BENITEZ, AGUSTINA MAGALI
+- **Tecnicatura:** (Marketing Digital)
+- **Cohorte / turno:** 2026 - TURNO NOCHE
+- **Fecha:** 28-11-2026
 - **Consigna que desarrollo:** `consignas/` + nombre del archivo
